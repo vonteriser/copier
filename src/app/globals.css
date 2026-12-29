@@ -1,0 +1,28 @@
+@import "tailwindcss" source("../");
+
+@theme {
+  --color-page: #101114;
+  --color-ink: #e9e9e4;
+  --color-muted: #969ba6;
+  --color-line: #2b2f39;
+  --color-accent: #c6f36b;
+  --color-accent-ink: #172100;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

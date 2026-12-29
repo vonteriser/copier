@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Both windows may listen for events. Everything else goes through COPIER's own commands.","local":true,"windows":["main","quick"],"permissions":["core:default"]}}
